@@ -1,0 +1,15 @@
+# configs/cnn_lstm.yaml
+experiment_name: "CNNLSTM_Baseline"
+
+model:
+  type: "cnn_lstm"
+  num_classes: 24
+
+training:
+  batch_size: 512
+  epochs: 50
+  learning_rate: 0.001
+  patience: 10
+
+data:
+  hdf5_path: "data/raw/mini_radioml_2018.hdf5"

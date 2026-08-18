@@ -1,0 +1,15 @@
+# configs/resnet1d.yaml
+experiment_name: "ResNet1D_Baseline"
+
+model:
+  type: "resnet1d"
+  num_classes: 24
+
+training:
+  batch_size: 512
+  epochs: 50
+  learning_rate: 0.001
+  patience: 10
+
+data:
+  hdf5_path: "data/raw/mini_radioml_2018.hdf5"

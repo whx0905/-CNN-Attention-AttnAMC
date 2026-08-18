@@ -1,0 +1,26 @@
+{
+  "experiment_name": "Attention_Run_01",
+  "output": {
+    "experiments_dir": "experiments"
+  },
+  "model": {
+    "type": "cnn_attention",
+    "input_shape": [
+      128,
+      2
+    ],
+    "num_classes": 24
+  },
+  "training": {
+    "epochs": 50,
+    "batch_size": 400,
+    "learning_rate": 0.001,
+    "early_stopping_patience": 10
+  },
+  "data": {
+    "hdf5_path": "data/raw/mini_radioml_2018.hdf5",
+    "train_split": 0.6,
+    "val_split": 0.2,
+    "test_split": 0.2
+  }
+}

@@ -1,0 +1,17 @@
+# configs/cnn1d.yaml
+experiment_name: "CNN1D_Baseline"
+
+model:
+  type: "cnn1d"         # 这里对应我们刚才在 factory.py 里写的名字
+  num_classes: 24
+
+training:
+  batch_size: 512
+  epochs: 50
+  learning_rate: 0.001
+  patience: 10          # 早停的耐心值（如果你的 train.py 里有写的话）
+
+data:
+  # 如果你的 dataset.py 需要在这里指定路径，请保持与原来一致
+ hdf5_path: "data/raw/mini_radioml_2018.hdf5"
+  

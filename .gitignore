@@ -1,0 +1,54 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and OS metadata
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Large datasets and generated data
+*.h5
+*.hdf5
+*.hdf
+*.mat
+*.npy
+*.npz
+data/raw/*
+!data/raw/LICENSE.TXT
+!data/raw/classes.txt
+!data/raw/classes-fixed.txt
+!data/raw/classes-fixed.json
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.onnx
+checkpoints/
+
+# Training/runtime artifacts
+logs/
+runs/
+wandb/
+tensorboard/
+*.log
+
+# Packaging/build artifacts
+build/
+dist/
+*.egg-info/
